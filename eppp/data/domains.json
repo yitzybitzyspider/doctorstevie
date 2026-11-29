@@ -1,0 +1,45 @@
+{
+  "note": "EPPP (Part 1-Knowledge) content domains and their share of the exam, from the ASPPB Candidate Handbook, November 2026. Used to weight full mock exams.",
+  "domains": [
+    {
+      "id": "biological",
+      "title": "Biological Bases of Behavior",
+      "weight": 10
+    },
+    {
+      "id": "cognitive-affective",
+      "title": "Cognitive-Affective Bases of Behavior",
+      "weight": 13
+    },
+    {
+      "id": "social-cultural",
+      "title": "Social and Cultural Bases of Behavior",
+      "weight": 11
+    },
+    {
+      "id": "lifespan",
+      "title": "Growth and Lifespan Development",
+      "weight": 12
+    },
+    {
+      "id": "assessment",
+      "title": "Assessment and Diagnosis",
+      "weight": 16
+    },
+    {
+      "id": "treatment",
+      "title": "Treatment, Intervention, Prevention and Supervision",
+      "weight": 15
+    },
+    {
+      "id": "research",
+      "title": "Research Methods and Statistics",
+      "weight": 7
+    },
+    {
+      "id": "ethics",
+      "title": "Ethical, Legal, and Professional Issues",
+      "weight": 16
+    }
+  ]
+}

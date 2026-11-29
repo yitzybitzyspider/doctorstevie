@@ -1,0 +1,431 @@
+{
+ "id": "ch05",
+ "number": 5,
+ "title": "Treatment and Intervention",
+ "domain": "treatment",
+ "sample": true,
+ "sections": [
+  {
+   "id": "ch05.behavioral",
+   "title": "Interventions based on behaviorism"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "ch05.behaviorism-model",
+   "section": "ch05.behavioral",
+   "title": "The behavioral view of psychopathology",
+   "summary": "Behaviorists hold that behavior is generated and maintained by factors outside the person: environmental and situational stimuli. Psychopathology is a problematic learned pattern.",
+   "explain": "Because the problem is learned, treatment is a matter of new learning. Treatments built on classical conditioning aim to undo a problematic connection, such as the ones behind phobias, anxiety and addiction, and they do it in one of two ways: **counterconditioning** or **classical extinction**.",
+   "explainAlt": [
+    "Think of a symptom as a habit the environment taught. The behaviorist does not ask what the symptom means. The question is what cues set it off and what keeps it going, and the treatment changes those."
+   ],
+   "confusions": [
+    "Counterconditioning replaces the old response with an incompatible one. Extinction pairs nothing new; it just presents the cue without the outcome until the response fades."
+   ],
+   "related": [
+    "ch05.counterconditioning",
+    "ch05.classical-extinction"
+   ]
+  },
+  {
+   "id": "ch05.counterconditioning",
+   "section": "ch05.behavioral",
+   "title": "Counterconditioning and reciprocal inhibition",
+   "summary": "Counterconditioning weakens a maladaptive conditioned response by strengthening a response that is incompatible with it. It rests on **reciprocal inhibition**: two incompatible responses cannot be experienced at the same time, and the stronger one inhibits the weaker.",
+   "explain": "Example: to weaken a fear of rats, strengthen relaxation in the presence of rats. If relaxation is the stronger response, it inhibits the fear. The four counterconditioning interventions are systematic desensitization, sensate focus, assertiveness training and aversive counterconditioning.",
+   "explainAlt": [
+    "You cannot be deeply relaxed and terrified in the same moment. Counterconditioning uses that: it makes sure the response you want is the stronger one whenever the trigger shows up, so the old response gets crowded out."
+   ],
+   "confusions": [
+    "Reciprocal inhibition is the principle; counterconditioning is the procedure built on it.",
+    "In aversive counterconditioning the incompatible response is unpleasant (nausea, pain) and it displaces pleasure. In the other three, a pleasant or adaptive response displaces anxiety."
+   ],
+   "related": [
+    "ch05.systematic-desensitization",
+    "ch05.sensate-focus",
+    "ch05.assertiveness-training",
+    "ch05.aversive-counterconditioning"
+   ]
+  },
+  {
+   "id": "ch05.systematic-desensitization",
+   "section": "ch05.behavioral",
+   "title": "Systematic desensitization",
+   "summary": "Joseph Wolpe's treatment for specific phobias: train deep relaxation, build an anxiety hierarchy, then have the client stay relaxed while being exposed gradually, starting with the lowest item.",
+   "explain": "Exposure can be in imagination or in vivo. It was once considered the most effective procedure for specific phobias, but more recent research finds that prolonged, intense exposure (flooding) is the most effective.",
+   "explainAlt": [
+    "Picture a ladder of feared situations. You climb one rung at a time, and you only move up while you are still relaxed. Relaxation is the stronger response at every rung, so the fear never gets to win."
+   ],
+   "confusions": [
+    "Systematic desensitization is gradual and paired with relaxation (counterconditioning). Flooding is prolonged, intense exposure, and it is the one current research favors for specific phobias."
+   ],
+   "related": [
+    "ch05.counterconditioning",
+    "ch05.classical-extinction"
+   ]
+  },
+  {
+   "id": "ch05.sensate-focus",
+   "section": "ch05.behavioral",
+   "title": "Sensate focus",
+   "summary": "Masters and Johnson's technique: pleasure is used as the counterconditioning response to inhibit performance anxiety.",
+   "explain": "Anxiety is reduced at the outset by asking the couple to abstain from intercourse. They use body massage, stopping at the first sign of anxiety, and the goal is to experience pleasure from intercourse with no anxiety. Of the four stages of the sexual response cycle (excitement, plateau, orgasm, resolution), the excitement stage is the focus of treatment.",
+   "explainAlt": [
+    "Performance anxiety comes from pressure to perform. Take intercourse off the table and the pressure goes with it, which leaves room for pleasure to become the stronger response."
+   ],
+   "confusions": [
+    "The focus of treatment is the excitement stage, not orgasm.",
+    "Abstaining from intercourse is the first step of the treatment, not its goal."
+   ],
+   "related": [
+    "ch05.counterconditioning"
+   ]
+  },
+  {
+   "id": "ch05.assertiveness-training",
+   "section": "ch05.behavioral",
+   "title": "Assertiveness training",
+   "summary": "An assertive response is antagonistic to social anxiety. Clients practise assertive responses, first by role-playing with the therapist and eventually in real-life situations.",
+   "explain": "It counts as counterconditioning because assertiveness and social anxiety are incompatible responses. Effective coping strategies lead to less social anxiety.",
+   "explainAlt": [],
+   "confusions": [
+    "It is classed with counterconditioning because the assertive response inhibits anxiety, even though it looks like skills training."
+   ],
+   "related": [
+    "ch05.counterconditioning"
+   ]
+  },
+  {
+   "id": "ch05.aversive-counterconditioning",
+   "section": "ch05.behavioral",
+   "title": "Aversive counterconditioning",
+   "summary": "Used to eliminate unwanted behaviors such as drinking, smoking and fetishes. The conditioned stimulus is paired with a new, stronger stimulus that elicits a strong negative response incompatible with the old conditioned response of pleasure.",
+   "explain": "It can be done in vivo or in imagination. In vivo example: Antabuse (disulfiram), where nausea and vomiting on drinking alcohol are incompatible with the earlier pleasure. In imagination it is called **covert sensitization**, for example imagining cancer cells destroying your body with each puff of a cigarette. It has been used for paraphilias, where it can bring short-term benefit but is not effective in the long run, with high rates of recidivism.",
+   "explainAlt": [
+    "Most counterconditioning swaps fear for something pleasant. This one runs the other way: it swaps pleasure for something unpleasant, so the thing that used to feel good now feels bad."
+   ],
+   "confusions": [
+    "Covert sensitization is the imagined version of aversive counterconditioning. Do not confuse it with systematic desensitization, which also can use imagination but pairs the stimulus with relaxation.",
+    "Short-term benefit for paraphilias does not hold up: recidivism is high."
+   ],
+   "related": [
+    "ch05.counterconditioning"
+   ]
+  },
+  {
+   "id": "ch05.classical-extinction",
+   "section": "ch05.behavioral",
+   "title": "Classical extinction",
+   "summary": "Presenting the conditioned stimulus without the unconditioned stimulus, over several trials or an extended period, until it no longer elicits the conditioned response.",
+   "explain": "Most fears do not extinguish on their own because people avoid the conditioned stimulus or flee quickly when they meet it, so they never stay long enough to learn that nothing bad follows. Extinction can be done as in vivo exposure (exposure with response prevention) or as exposure in imagination.",
+   "explainAlt": [
+    "Avoidance protects the fear. Every time you leave early, you leave before the lesson. Extinction keeps you there until the alarm has nothing left to predict."
+   ],
+   "confusions": [
+    "Extinction adds no competing response; counterconditioning does.",
+    "With phobias the original unconditioned stimulus is often unknown. The feared object is the conditioned stimulus."
+   ],
+   "related": [
+    "ch05.behaviorism-model",
+    "ch05.systematic-desensitization"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "type": "flashcard",
+   "concept": "ch05.behaviorism-model",
+   "front": "According to behaviorists, what generates and maintains behavior, and what is psychopathology?",
+   "back": "Factors external to the person: environmental and situational stimuli. Psychopathology results from problematic learned patterns.",
+   "id": "ch05.s01"
+  },
+  {
+   "type": "cloze",
+   "concept": "ch05.behaviorism-model",
+   "text": "Treatments based on classical conditioning unlearn problematic connections using {{counterconditioning}} or classical {{extinction}}.",
+   "id": "ch05.s02"
+  },
+  {
+   "type": "flashcard",
+   "concept": "ch05.counterconditioning",
+   "front": "What is the principle of reciprocal inhibition?",
+   "back": "Two incompatible responses cannot be experienced at the same time; the stronger response inhibits the weaker one.",
+   "id": "ch05.s03"
+  },
+  {
+   "type": "match",
+   "concept": "ch05.counterconditioning",
+   "prompt": "Match each counterconditioning technique to the response it uses.",
+   "pairs": [
+    [
+     "Systematic desensitization",
+     "Relaxation"
+    ],
+    [
+     "Sensate focus",
+     "Pleasure"
+    ],
+    [
+     "Assertiveness training",
+     "Assertive behavior"
+    ],
+    [
+     "Aversive counterconditioning",
+     "Nausea or pain"
+    ]
+   ],
+   "id": "ch05.s04"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.counterconditioning",
+   "stem": "A therapist treating a fear of rats focuses on strengthening the client's relaxation response in the presence of rats. This approach is best described as:",
+   "choices": [
+    "Counterconditioning.",
+    "Classical extinction.",
+    "Covert sensitization.",
+    "Flooding."
+   ],
+   "answer": 0,
+   "rationale": "Strengthening a response that is incompatible with fear, so that it inhibits the fear, is counterconditioning. Extinction and flooding present the feared stimulus without adding a competing response.",
+   "choiceNotes": [
+    null,
+    "Extinction presents the conditioned stimulus alone, with no competing response.",
+    "This is the imagined form of aversive counterconditioning, used to reduce pleasure.",
+    "Flooding is prolonged, intense exposure, with no relaxation pairing."
+   ],
+   "id": "ch05.s05"
+  },
+  {
+   "type": "own_words",
+   "concept": "ch05.counterconditioning",
+   "prompt": "In your own words, explain how counterconditioning reduces a fear.",
+   "keyPoints": [
+    "Two incompatible responses cannot occur together (reciprocal inhibition)",
+    "The stronger response inhibits the weaker one",
+    "Treatment strengthens a response incompatible with the fear, such as relaxation",
+    "The maladaptive conditioned response is weakened as a result"
+   ],
+   "model": "Fear and a response like relaxation cannot be felt at the same moment, and whichever is stronger wins. Counterconditioning builds up the incompatible response in the presence of the feared stimulus until it is the stronger one, which weakens the fear response.",
+   "id": "ch05.s06"
+  },
+  {
+   "type": "cloze",
+   "concept": "ch05.systematic-desensitization",
+   "text": "Systematic desensitization was developed by {{Joseph Wolpe|Wolpe}} and is used for specific {{phobias|phobia}}.",
+   "id": "ch05.s07"
+  },
+  {
+   "type": "order",
+   "concept": "ch05.systematic-desensitization",
+   "prompt": "Put the steps of systematic desensitization in order.",
+   "sequence": [
+    "Train the client to relax deeply",
+    "Construct an anxiety hierarchy",
+    "Expose the client to the lowest item while relaxed",
+    "Move gradually up the hierarchy"
+   ],
+   "id": "ch05.s08"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.systematic-desensitization",
+   "stem": "According to more recent research, the most effective treatment for specific phobias is:",
+   "choices": [
+    "Prolonged and intense exposure.",
+    "Systematic desensitization.",
+    "Assertiveness training.",
+    "Covert sensitization."
+   ],
+   "answer": 0,
+   "rationale": "Systematic desensitization used to be regarded as the most effective procedure, but more recent research favors prolonged, intense exposure (flooding).",
+   "choiceNotes": [
+    null,
+    "Formerly considered the most effective; no longer.",
+    null,
+    null
+   ],
+   "id": "ch05.s09"
+  },
+  {
+   "type": "explain",
+   "concept": "ch05.systematic-desensitization",
+   "prompt": "A client with a fear of dogs asks what systematic desensitization will involve. Explain it to them in plain language.",
+   "keyPoints": [
+    "Learning to relax deeply first",
+    "Building a list of feared situations from least to most frightening",
+    "Facing them gradually, starting with the easiest, while staying relaxed",
+    "Can be done in imagination or in real life"
+   ],
+   "model": "First we will practise a way of relaxing deeply. Then we will make a list of situations involving dogs, from the least scary to the most. We start with the easiest one, either imagining it or doing it for real, and stay with it while you are relaxed. We only move up when you are ready.",
+   "id": "ch05.s10"
+  },
+  {
+   "type": "flashcard",
+   "concept": "ch05.sensate-focus",
+   "front": "Who developed sensate focus, and what response does it use to inhibit performance anxiety?",
+   "back": "Masters and Johnson. It uses pleasure as the counterconditioning response.",
+   "id": "ch05.s11"
+  },
+  {
+   "type": "order",
+   "concept": "ch05.sensate-focus",
+   "prompt": "Put the stages of the sexual response cycle in order.",
+   "sequence": [
+    "Excitement",
+    "Plateau",
+    "Orgasm",
+    "Resolution"
+   ],
+   "id": "ch05.s12"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.sensate-focus",
+   "stem": "In sensate focus, the stage of the sexual response cycle that is the focus of treatment is:",
+   "choices": [
+    "Excitement.",
+    "Plateau.",
+    "Orgasm.",
+    "Resolution."
+   ],
+   "answer": 0,
+   "rationale": "The excitement stage, in which arousal is initiated through physical or psychological stimulation, is the focus of sensate focus.",
+   "id": "ch05.s13"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.sensate-focus",
+   "scenario": "A couple seeks help because one partner experiences intense performance anxiety during sex. The therapist plans to use sensate focus.",
+   "stem": "The therapist will most likely begin by:",
+   "choices": [
+    "Asking the couple to abstain from intercourse.",
+    "Constructing an anxiety hierarchy of sexual situations.",
+    "Pairing sexual imagery with an aversive stimulus.",
+    "Having the couple role-play assertive requests."
+   ],
+   "answer": 0,
+   "rationale": "Sensate focus reduces anxiety at the outset by requiring the couple to abstain from intercourse, then uses massage that is discontinued at the first sign of anxiety.",
+   "choiceNotes": [
+    null,
+    "That belongs to systematic desensitization.",
+    "That is aversive counterconditioning.",
+    "That is assertiveness training."
+   ],
+   "id": "ch05.s14"
+  },
+  {
+   "type": "flashcard",
+   "concept": "ch05.assertiveness-training",
+   "front": "Why is assertiveness training considered a form of counterconditioning?",
+   "back": "An assertive response is antagonistic to social anxiety, so practising it inhibits the anxiety. Clients role-play with the therapist first, then use it in real-life situations.",
+   "id": "ch05.s15"
+  },
+  {
+   "type": "cloze",
+   "concept": "ch05.aversive-counterconditioning",
+   "text": "Aversive counterconditioning carried out in imagination is called {{covert sensitization}}.",
+   "id": "ch05.s16"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.aversive-counterconditioning",
+   "stem": "Antabuse (disulfiram) used in the treatment of alcohol use is an example of:",
+   "choices": [
+    "In vivo aversive counterconditioning.",
+    "Covert sensitization.",
+    "Classical extinction.",
+    "Systematic desensitization."
+   ],
+   "answer": 0,
+   "rationale": "Antabuse produces nausea and vomiting when alcohol is ingested. That real, physical response is incompatible with the earlier response of pleasure, which makes it in vivo aversive counterconditioning.",
+   "choiceNotes": [
+    null,
+    "Covert sensitization is done in imagination.",
+    null,
+    null
+   ],
+   "id": "ch05.s17"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.aversive-counterconditioning",
+   "stem": "Research on aversive counterconditioning for paraphilias indicates that it:",
+   "choices": [
+    "Can have short-term benefits but has high rates of recidivism.",
+    "Is the most effective long-term treatment.",
+    "Is effective only when conducted in vivo.",
+    "Has no measurable effect at any point."
+   ],
+   "answer": 0,
+   "rationale": "It can produce short-term benefits, but it is not effective in the long run and recidivism rates are high.",
+   "id": "ch05.s18"
+  },
+  {
+   "type": "compare",
+   "concepts": [
+    "ch05.aversive-counterconditioning",
+    "ch05.systematic-desensitization"
+   ],
+   "prompt": "Covert sensitization and systematic desensitization can both be done in imagination. What makes them different?",
+   "keyPoints": [
+    "Both are forms of counterconditioning",
+    "Systematic desensitization pairs the stimulus with relaxation to reduce fear",
+    "Covert sensitization pairs the stimulus with an unpleasant image to reduce pleasure",
+    "One targets phobias; the other targets unwanted behaviors such as smoking or drinking"
+   ],
+   "model": "Both are counterconditioning, and both can use imagery. Systematic desensitization pairs a feared stimulus with relaxation so that fear is inhibited, and it is used for phobias. Covert sensitization pairs a pleasurable but unwanted behavior with an aversive image, so that the bad feeling displaces the pleasure.",
+   "id": "ch05.s19"
+  },
+  {
+   "type": "flashcard",
+   "concept": "ch05.classical-extinction",
+   "front": "Why do most fears fail to extinguish naturally?",
+   "back": "People avoid the conditioned stimulus, or quickly flee when confronted by it, so the stimulus is never experienced without the feared outcome for long enough.",
+   "id": "ch05.s20"
+  },
+  {
+   "type": "cloze",
+   "concept": "ch05.classical-extinction",
+   "text": "Classical extinction presents the {{conditioned stimulus|CS}} without the {{unconditioned stimulus|US}} until the conditioned response no longer occurs.",
+   "id": "ch05.s21"
+  },
+  {
+   "type": "mcq",
+   "concept": "ch05.classical-extinction",
+   "stem": "A client with a spider phobia is exposed to a spider and prevented from leaving until the fear subsides. No relaxation training is used. This procedure relies on:",
+   "choices": [
+    "Classical extinction.",
+    "Reciprocal inhibition.",
+    "Aversive counterconditioning.",
+    "Covert sensitization."
+   ],
+   "answer": 0,
+   "rationale": "Presenting the conditioned stimulus without the unconditioned stimulus, while preventing avoidance, is classical extinction (in vivo exposure with response prevention). No incompatible response is added, so it is not counterconditioning.",
+   "choiceNotes": [
+    null,
+    "Reciprocal inhibition needs a competing response such as relaxation.",
+    null,
+    null
+   ],
+   "id": "ch05.s22"
+  },
+  {
+   "type": "connect",
+   "concepts": [
+    "ch05.counterconditioning",
+    "ch05.classical-extinction"
+   ],
+   "prompt": "Counterconditioning and classical extinction are the two ways treatments based on classical conditioning undo a learned connection. Explain how each works and how you would tell them apart in a vignette.",
+   "keyPoints": [
+    "Counterconditioning strengthens a response incompatible with the old one",
+    "Extinction presents the conditioned stimulus without the unconditioned stimulus until the response fades",
+    "Look for a competing response (relaxation, pleasure, assertiveness, aversion) to identify counterconditioning",
+    "Look for exposure with avoidance prevented and nothing added to identify extinction"
+   ],
+   "model": "Counterconditioning replaces the old response: it builds a stronger, incompatible response to the same stimulus. Extinction removes the old response by presenting the stimulus over and over without the outcome it used to predict, while blocking avoidance. In a vignette, if the therapist adds something that competes with the response, it is counterconditioning. If the client is simply kept in contact with the stimulus, it is extinction.",
+   "id": "ch05.s23"
+  }
+ ]
+}
