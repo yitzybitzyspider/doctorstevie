@@ -42,6 +42,7 @@ def pdf_pages(path):
 def pages_from_text_layer(path):
     xml = run(["pdftotext", "-bbox-layout", path, "-"]).stdout.decode("utf-8", "replace")
     xml = re.sub(r"<!DOCTYPE[^>]*>", "", xml)
+    xml = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]", "", xml)  # characters XML does not allow
     xml = re.sub(r'\sxmlns="[^"]+"', "", xml, count=1)
     root = ET.fromstring(xml)
     pages = []
@@ -246,9 +247,13 @@ def assemble(title, pages, ocr):
 def convert_pdf(path, title, pool):
     n = pdf_pages(path)
     chars = len(run(["pdftotext", path, "-"]).stdout)
+    pages = None
     if n and chars / n >= 200:
-        pages, ocr = pages_from_text_layer(path), False
-    else:
+        try:
+            pages, ocr = pages_from_text_layer(path), False
+        except ET.ParseError:
+            pages = None  # damaged text layer: fall back to reading the page images
+    if pages is None:
         pages, ocr = pages_from_ocr(path, pool), True
     md, words, conf, low = assemble(title, pages, ocr)
     note = "> Text recognised from a scanned copy. Expect occasional misread characters; tables and figures may be garbled.\n\n" if ocr else ""
