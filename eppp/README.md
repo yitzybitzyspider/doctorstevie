@@ -20,6 +20,7 @@ Served at `doctorstevie.com/eppp/`. Plain HTML, CSS and ES modules; no build ste
 | `js/views/` | Screens: Today, Study, Drill, Exams, Progress, Library, Plan, Settings |
 | `data/` | `domains.json` (EPPP blueprint weights), `manifest.json`, chapter files |
 | `db/schema.sql` | Database schema for content, reference documents and progress |
+| `tools/eppp_convert.py` | Converts a folder of source material (PDF, scans, Word, Excel, audio) to Markdown on your own computer |
 
 Run locally from the repo root with `python3 -m http.server`, open `/eppp/`, and choose "Open local preview".
 
@@ -67,3 +68,23 @@ Item types are introduced in order of depth: recall and fill-in first, then mult
 - Bands: under 40 needs work, 40 to 69 building, 70 to 87 solid, 88 and above mastered.
 - A section's exam unlocks at 80% of its concepts studied with average mastery of 60 or more.
 - Review intervals are capped at a third of the days left before the exam.
+
+## Converting source material
+
+`tools/eppp_convert.py` turns a folder of study material into Markdown using only local tools and models: `pdftotext` for PDFs with text, Tesseract OCR for scans, pandoc for Word files, and a local Whisper model for audio. Nothing is uploaded.
+
+On a Mac:
+
+```bash
+brew install poppler tesseract pandoc ffmpeg
+```
+
+```bash
+python3 -m venv ~/eppp-venv && ~/eppp-venv/bin/pip install openpyxl numpy faster-whisper
+```
+
+```bash
+~/eppp-venv/bin/python eppp/tools/eppp_convert.py "/path/to/folder"
+```
+
+On Apple Silicon, also `pip install mlx-whisper` for much faster transcription. Output goes to a sibling folder named `<folder> - Markdown`; finished files are skipped on a re-run. Source material and its Markdown stay out of this repo, which is public.
