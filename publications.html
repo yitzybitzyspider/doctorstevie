@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selected Publications — Stevie Schapiro, Ph.D.</title>
+  <meta name="description" content="Selected publications by Dr. Stevie Schapiro on trauma, grief and bereavement, and psychological assessment, with links to each paper." />
+  <meta name="robots" content="noindex, nofollow" />
+  <!-- When the site launches: change the robots line below to "index, follow" and update robots.txt to allow crawling. -->
+  <link rel="canonical" href="https://doctorstevie.com/publications.html" />
+  <meta name="author" content="Stevie J. Schapiro, Ph.D." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream:   #FAF8F4;
+      --sage:    #8BA888;
+      --sage-lt: #C8D9C6;
+      --ink:     #2C2C2C;
+      --mid:     #6B6B6B;
+      --rule:    #E4DDD5;
+      --white:   #FFFFFF;
+      --maxw:    1240px;
+      --pad-x:   max(8%, calc((100% - 1240px) / 2));
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--cream);
+      border-bottom: 1px solid var(--rule);
+      padding: 0 max(5%, calc((100% - var(--maxw)) / 2));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.6rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--mid);
+      text-decoration: none;
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover { color: var(--sage); }
+
+    .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+    .nav-toggle span { display: block; width: 22px; height: 1.5px; background: var(--ink); margin: 5px 0; transition: 0.3s; }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: calc(100vh - 64px);
+      align-items: center;
+      gap: 4rem;
+      padding: 6rem var(--pad-x);
+    }
+
+    .hero-text h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 300;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-text h1 em { font-style: italic; color: var(--sage); }
+
+    .hero-tagline {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 1rem;
+    }
+
+    .hero-text p {
+      font-size: 1.05rem;
+      color: var(--mid);
+      max-width: 44ch;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 2.25rem;
+      border: 1.5px solid var(--sage);
+      color: var(--sage);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.25s, color 0.25s;
+      cursor: pointer;
+    }
+
+    .btn:hover { background: var(--sage); color: var(--white); }
+    .btn-filled { background: var(--sage); color: var(--white); }
+    .btn-filled:hover { background: #7a9777; border-color: #7a9777; }
+
+    .hero-image { display: flex; justify-content: center; align-items: center; }
+
+    .photo-frame {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 3/4;
+      background: var(--sage-lt);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .divider { border: none; border-top: 1px solid var(--rule); margin: 0 var(--pad-x); }
+
+    .divider-wave {
+      border: none;
+      height: 16px;
+      margin: 0.5rem var(--pad-x);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 8 Q10 1 20 8 T40 8' fill='none' stroke='%238BA888' stroke-width='1.1'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+      background-size: 40px 16px;
+      opacity: 0.5;
+    }
+
+    .quote-section {
+      padding: 6rem 8%;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .quote-section blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.55rem, 3vw, 2.4rem);
+      font-weight: 300;
+      font-style: italic;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .quote-note {
+      display: block;
+      margin-top: 1.25rem;
+      font-family: 'Inter', sans-serif;
+      font-style: normal;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+
+    .section { padding: 6rem var(--pad-x); }
+    .section.alt { background: #F3F0EB; }
+
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-head {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 300;
+      line-height: 1.2;
+      margin-bottom: 2.5rem;
+    }
+
+    .lead { font-size: 1.05rem; color: var(--mid); max-width: 70ch; margin-bottom: 1.25rem; }
+    .lead:last-of-type { margin-bottom: 0; }
+
+    .callout {
+      border-left: 2px solid var(--sage);
+      padding-left: 1.6rem;
+      margin: 2rem 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.25rem, 2vw, 1.55rem);
+      font-weight: 300;
+      line-height: 1.5;
+      color: var(--ink);
+      max-width: 60ch;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.7fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .education-list { margin-top: 1rem; list-style: none; }
+    .education-list li { padding: 1rem 0; border-top: 1px solid var(--rule); display: flex; align-items: center; gap: 1.1rem; }
+    .edu-logo { flex: 0 0 68px; width: 68px; height: 44px; object-fit: contain; }
+    .education-list li:last-child { border-bottom: 1px solid var(--rule); }
+    .education-list strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .education-list span { font-size: 0.85rem; color: var(--mid); }
+
+    .pub-list { margin-top: 1.5rem; list-style: none; max-width: 80ch; }
+    .pub-list li { padding: 1.1rem 0; border-top: 1px solid var(--rule); font-size: 0.9rem; color: var(--mid); line-height: 1.65; }
+    .pub-list li:last-child { border-bottom: 1px solid var(--rule); }
+    .pub-list a.pub-title {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      line-height: 1.35;
+      color: var(--ink);
+      text-decoration: none;
+      margin-bottom: 0.3rem;
+      transition: color 0.3s ease;
+    }
+    .pub-list a.pub-title:hover, .pub-list a.pub-title:focus-visible { color: #5f7f5c; text-decoration: underline; text-underline-offset: 3px; }
+    .pub-list a.pub-title::after { content: " \2197"; font-family: 'Inter', sans-serif; font-size: 0.75em; color: var(--sage); }
+    .pub-list strong { font-weight: 500; color: var(--ink); }
+
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      padding: 2.25rem 1.75rem;
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+    }
+    .card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 400;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+    .card-desc { font-size: 0.85rem; color: var(--mid); line-height: 1.6; }
+    .card-tags {
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.78rem;
+      letter-spacing: 0.01em;
+      color: var(--sage);
+      line-height: 1.9;
+    }
+
+    .subsection { margin-top: 3.5rem; }
+    .subhead {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+    }
+
+    .tag-list { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .tag {
+      border: 1px solid var(--rule);
+      background: var(--white);
+      padding: 0.5rem 1.1rem;
+      font-size: 0.85rem;
+      color: var(--ink);
+      border-radius: 2px;
+    }
+
+    .col-list { columns: 2; column-gap: 3rem; list-style: none; }
+    .col-list li {
+      padding: 0.55rem 0;
+      font-size: 0.92rem;
+      color: var(--mid);
+      break-inside: avoid;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .contact-section { padding: 7rem var(--pad-x); text-align: center; }
+    .contact-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: 300;
+      margin-bottom: 1.25rem;
+    }
+    .contact-section p { color: var(--mid); max-width: 46ch; margin: 0 auto 2.5rem; }
+    .crisis-note {
+      margin: 3rem auto 0;
+      max-width: 52ch;
+      font-size: 0.8rem;
+      line-height: 1.7;
+      color: var(--mid);
+      border-top: 1px solid var(--rule);
+      padding-top: 1.75rem;
+    }
+    .crisis-note strong { color: var(--sage); font-weight: 500; }
+
+    /* CARD HOVER */
+    .card { transition: transform 0.5s cubic-bezier(.2,.6,.2,1), box-shadow 0.45s ease, border-color 0.45s ease, opacity 0.7s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 14px 34px rgba(44,44,44,0.08); border-color: var(--sage-lt); }
+    .card:hover .card-tags { color: #7a9777; }
+
+    /* QUOTE READ-OUT */
+    .quote-word { display: inline-block; }
+
+    /* SCROLL REVEAL + MOTION (motion-safe only) */
+    @media (prefers-reduced-motion: no-preference) {
+      .anim .hero-text > *,
+      .anim .section-label,
+      .anim .section-head,
+      .anim .lead,
+      .anim .callout,
+      .anim .education-list,
+      .anim .subhead,
+      .anim .tag-list,
+      .anim .col-list,
+      .anim .contact-section > *,
+      .anim .photo-frame {
+        transition: opacity 0.7s ease, transform 0.6s cubic-bezier(.2,.6,.2,1);
+      }
+      .anim .hero-text > *:not(.in),
+      .anim .section-label:not(.in),
+      .anim .section-head:not(.in),
+      .anim .lead:not(.in),
+      .anim .callout:not(.in),
+      .anim .education-list:not(.in),
+      .anim .subhead:not(.in),
+      .anim .tag-list:not(.in),
+      .anim .col-list:not(.in),
+      .anim .contact-section > *:not(.in),
+      .anim .photo-frame:not(.in),
+      .anim .card:not(.in) {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      .anim .card:nth-child(2) { transition-delay: 0.08s; }
+      .anim .card:nth-child(3) { transition-delay: 0.16s; }
+      .anim .card:nth-child(5) { transition-delay: 0.08s; }
+      .anim .card:nth-child(6) { transition-delay: 0.16s; }
+
+      .anim .quote-section blockquote:not(.ready) { opacity: 0; }
+      .quote-word { opacity: 0; transform: translateY(10px); transition: opacity 0.55s ease, transform 0.55s ease; }
+      .quote-word.in { opacity: 1; transform: none; }
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 2.5rem var(--pad-x);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--mid);
+    }
+    footer a { color: var(--mid); text-decoration: none; }
+    footer a:hover { color: var(--sage); }
+
+    @media (max-width: 1100px) {
+      .nav-links { gap: 1.1rem; }
+      .nav-links a { font-size: 0.68rem; letter-spacing: 0.06em; }
+    }
+
+    @media (max-width: 920px) {
+      .card-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--cream); padding: 1.5rem 5%; border-bottom: 1px solid var(--rule); gap: 1.25rem; }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: block; }
+      .hero { grid-template-columns: 1fr; padding: 3rem 6%; min-height: auto; gap: 2.5rem; }
+      .hero-image { order: -1; }
+      .photo-frame { max-width: 220px; aspect-ratio: 1/1; border-radius: 50%; margin: 0 auto; }
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .col-list { columns: 1; }
+      .section { padding: 4rem 6%; }
+      .contact-section, .quote-section { padding: 4rem 6%; }
+      .divider, .divider-wave { margin: 0 6%; }
+      footer { flex-direction: column; gap: 0.75rem; text-align: center; }
+    }
+  </style>
+  <script>document.documentElement.classList.add('anim');</script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html#home" class="nav-logo">Stevie Schapiro, Ph.D.</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#clinical">Clinical Interests</a></li>
+      <li><a href="index.html#assessment">Assessment</a></li>
+      <li><a href="index.html#essence">Approach</a></li>
+      <li><a href="publications.html" aria-current="page">Publications</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="section" id="publications" style="padding-top:9rem;min-height:70vh;">
+    <p class="section-label">Research</p>
+    <h1 class="section-head">Selected publications</h1>
+    <p class="lead">A selection of my published work on trauma, grief, and assessment. The complete list is in my <a href="CV%202026_SS.pdf" target="_blank" rel="noopener" style="color:inherit;">CV</a>.</p>
+    <ul class="pub-list">
+      <li>
+        <a class="pub-title" href="https://doi.org/10.1080/00332747.2025.2530315" target="_blank" rel="noopener">Bereavement, Loss, and Grief in War-Exposed Children and Adolescents: A Review and Implications for Assessment, Intervention, and Policy</a>
+        Layne, C. M., Sloan-Pena, G., Dixon, K., Bell, L., Barrientos, B., <strong>Schapiro, S.</strong>, Nalluri, A., Mandadi, R., &amp; Etuk, I. (2025). <em>Psychiatry, 88</em>(3), 220&ndash;239.
+      </li>
+      <li>
+        <a class="pub-title" href="https://hospicefoundation.org/product/understanding-prolonged-grief-disorder/" target="_blank" rel="noopener">Grief in Bereaved Children and Adolescents: Developmental Features, Assessment, and Intervention</a>
+        Layne, C. M., Ho Misiaszek, K. S., Barrientos, B. A., Ahmad, A., Andr&eacute;, K., Gellman, J., Golden, C., &amp; <strong>Schapiro, S.</strong> (2024). In K. J. Doka &amp; A. S. Tucci (Eds.), <em>Understanding Prolonged Grief Disorder</em>. Hospice Foundation of America.
+      </li>
+      <li>
+        <a class="pub-title" href="https://nsuworks.nova.edu/psyassessment/vol13/iss1/4/" target="_blank" rel="noopener">MMPI: Black and White Differences in the United States</a>
+        <strong>Schapiro, S.</strong>, Ellis, D., &amp; Golden, C. (2023). <em>Archives of Assessment Psychology, 13</em>(1), 69&ndash;92.
+      </li>
+      <li>
+        <a class="pub-title" href="https://doi.org/10.1016/j.eatbeh.2023.101730" target="_blank" rel="noopener">Mediating Effects of a Weight-Inclusive Health Promotion Program on Maladaptive Eating in Women With High Body Mass Index</a>
+        Mensinger, J. L., Shepherd, B. F., <strong>Schapiro, S.</strong>, Aware, Y., Brochu, P. M., Tylka, T. L., &amp; Calogero, R. M. (2023). <em>Eating Behaviors, 49</em>, 101730.
+      </li>
+      <li>
+        <a class="pub-title" href="https://societyforpsychotherapy.org/social-cognitive-affect-self-discrepancy-in-suicide/" target="_blank" rel="noopener">Social Cognitive Affect: Self-Discrepancy in Suicide</a>
+        <strong>Schapiro, S.</strong> (2023). Society for the Advancement of Psychotherapy.
+      </li>
+      <li>
+        <a class="pub-title" href="https://istss.org/public-resources/friday-fast-facts/grief-and-bereavement" target="_blank" rel="noopener">Bereavement, Prolonged Grief Disorder, and Bereavement-Informed Care for Children and Adolescents</a>
+        Layne, C. M., Ahmad, A., <strong>Schapiro, S.</strong>, &amp; Yoder, B. (2022). <em>ISTSS Traumatic StressPoints</em>.
+      </li>
+      <li>
+        <a class="pub-title" href="https://doi.org/10.1093/arclin/acac060.301" target="_blank" rel="noopener">Differences in Regional Cerebral Blood Flow for Females and Males With Elevated Self-Reported PTSD Symptoms</a>
+        Nunez, C., Alshamsi, M., <strong>Schapiro, S.</strong>, McDonald, B., Golden, C., Amen, D., &amp; Willeumier, K. (2022). <em>Archives of Clinical Neuropsychology, 37</em>(6), 1455.
+      </li>
+      <li>
+        <a class="pub-title" href="https://compendiumlive.com/2022/07/the-use-and-benefits-of-vibration-as-a-supplement-to-conventional-local-anesthetic-injection/" target="_blank" rel="noopener">The Use and Benefits of Vibration as a Supplement to Conventional Local Anesthetic Injection</a>
+        Schapiro, J., <strong>Schapiro, S.</strong>, &amp; Schapiro, R. (2022). <em>Compendium of Continuing Education in Dentistry, 43</em>(7), e5&ndash;e9.
+      </li>
+    </ul>
+    <a href="index.html" class="btn" style="margin-top:2.5rem;">Back to Home</a>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Stevie Schapiro, Ph.D.</span>
+    <a href="https://www.linkedin.com/in/stevie-schapiro-ms-982208137/" target="_blank" rel="noopener">LinkedIn</a>
+  </footer>
+
+  <div id="gate" style="display:flex;position:fixed;inset:0;z-index:9999;background:#FAF8F4;align-items:center;justify-content:center;font-family:'Inter',sans-serif;">
+    <div style="text-align:center;max-width:340px;padding:2rem;">
+      <p style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;margin-bottom:0.5rem;">Stevie Schapiro, Ph.D.</p>
+      <p style="font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;color:#6B6B6B;margin-bottom:2.5rem;">Coming Soon</p>
+      <input id="gate-input" type="password" placeholder="Enter password" style="width:100%;padding:0.75rem 1rem;border:1.5px solid #E4DDD5;background:#fff;font-family:'Inter',sans-serif;font-size:0.95rem;outline:none;color:#2C2C2C;margin-bottom:0.75rem;border-radius:1px;" onkeydown="if(event.key==='Enter')unlock()" />
+      <p id="gate-err" style="color:#c0392b;font-size:0.8rem;min-height:1.2em;margin-bottom:0.75rem;"></p>
+      <button onclick="unlock()" style="width:100%;padding:0.85rem;background:#8BA888;color:#fff;border:none;font-family:'Inter',sans-serif;font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;">Enter</button>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      if (sessionStorage.getItem('ds_auth') === '1') {
+        document.getElementById('gate').style.display = 'none';
+      }
+    })();
+    function unlock() {
+      var val = document.getElementById('gate-input').value;
+      if (val === 'stevie123') {
+        sessionStorage.setItem('ds_auth', '1');
+        document.getElementById('gate').style.display = 'none';
+      } else {
+        document.getElementById('gate-err').textContent = 'Incorrect password.';
+        document.getElementById('gate-input').focus();
+      }
+    }
+
+    /* Scroll-reveal and word-by-word quotes */
+    (function() {
+      var hasIO = ('IntersectionObserver' in window);
+
+      /* Fade content up as it enters view */
+      var els = document.querySelectorAll('.hero-text > *, .section-label, .section-head, .lead, .callout, .education-list, .card, .subhead, .tag-list, .col-list, .contact-section > *, .photo-frame');
+      if (!hasIO) {
+        els.forEach(function(el) { el.classList.add('in'); });
+      } else {
+        var io = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('in');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+        els.forEach(function(el) { io.observe(el); });
+      }
+
+      /* Quotes that read out word by word */
+      var quotes = document.querySelectorAll('.quote-section blockquote');
+      quotes.forEach(function(bq) {
+        var words = bq.textContent.trim().split(/\s+/);
+        bq.textContent = '';
+        words.forEach(function(w, i) {
+          var span = document.createElement('span');
+          span.className = 'quote-word';
+          span.textContent = w;
+          span.style.transitionDelay = (i * 0.06) + 's';
+          bq.appendChild(span);
+          if (i < words.length - 1) { bq.appendChild(document.createTextNode(' ')); }
+        });
+        bq.classList.add('ready');
+      });
+      if (hasIO) {
+        var qio = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) {
+            if (e.isIntersecting) {
+              e.target.querySelectorAll('.quote-word').forEach(function(w) { w.classList.add('in'); });
+              qio.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        quotes.forEach(function(bq) { qio.observe(bq); });
+      } else {
+        document.querySelectorAll('.quote-word').forEach(function(w) { w.classList.add('in'); });
+      }
+    })();
+  </script>
+
+</body>
+</html>
