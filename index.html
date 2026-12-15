@@ -1501,6 +1501,8 @@
       align-items: start;
     }
 
+    .about-side { align-self: center; text-align: right; }
+    .about-side .education-list li { flex-direction: row-reverse; }
     .education-list { margin-top: 1rem; list-style: none; }
     .education-list li { padding: 1rem 0; border-top: 1px solid var(--rule); display: flex; align-items: center; gap: 1.1rem; }
     .edu-logo { flex: 0 0 60px; width: 60px; height: 60px; object-fit: contain; }
@@ -1683,6 +1685,8 @@
       .hero-image { order: -1; }
       .photo-frame { max-width: 220px; aspect-ratio: 1/1; border-radius: 50%; margin: 0 auto; }
       .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .about-side { text-align: left; }
+      .about-side .education-list li { flex-direction: row; }
       .col-list { columns: 1; }
       .section { padding: 4rem 6%; }
       .contact-section, .quote-section { padding: 4rem 6%; }
